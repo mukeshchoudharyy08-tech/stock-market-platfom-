@@ -1,0 +1,7 @@
+Semiconductors|Technology
+Semiconductors|Automotive
+Technology|Telecommunications
+Automotive|Manufacturing
+Telecommunications|MediaEntertainment
+Manufacturing|EnergyOil
+EnergyOil|Transportation
